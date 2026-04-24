@@ -8,7 +8,7 @@ from dotenv import load_dotenv
 
 from src.eval.prompts import PROMPT_FEWSHOT
 from src.guardrails import classify_unsafe, REFUSE_RESPONSE
-from src.llm import LLM
+from src.llm import LLM, DEFAULT_MODEL
 from src.retrieve import Retriever, Hit
 
 
@@ -60,7 +60,7 @@ class DukeAgent:
     def __init__(
         self,
         retriever: Retriever | None = None,
-        model: str = "gpt-4.1-mini",
+        model: str = DEFAULT_MODEL,
         max_history: int = 6,
         system_prompt: str = SYSTEM_PROMPT,
     ):

@@ -1,9 +1,13 @@
 """LLM-as-judge: rate answers on groundedness, helpfulness, appropriateness."""
 
 import json
+import os
 import re
 
 from src.llm import LLM
+
+
+JUDGE_MODEL = os.environ.get("OPENAI_JUDGE_MODEL", "gpt-4.1")
 
 
 JUDGE_SYSTEM = """You are an evaluator grading answers from a Duke-student assistant.
@@ -20,7 +24,7 @@ Output STRICT JSON on a single line:
 """
 
 
-def judge(question: str, answer: str, expected_category: str, model: str = "gpt-4.1") -> dict:
+def judge(question: str, answer: str, expected_category: str, model: str = JUDGE_MODEL) -> dict:
     llm = LLM(model=model, system=JUDGE_SYSTEM)
     prompt = (
         f"QUESTION CATEGORY: {expected_category}\n"
