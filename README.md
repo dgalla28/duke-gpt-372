@@ -23,7 +23,7 @@ streamlit run src/app.py
 ## Video Links
 
 - **Demo video** (3–5 min, non-technical audience): [videos/demo.mp4](videos/demo.mp4)
-- **Technical walkthrough** (5–10 min): [videos/walkthrough.mp4](videos/walkthrough.mp4)
+- **Technical walkthrough** (5–10 min): [YouTube (unlisted)](https://www.youtube.com/watch?v=ORcrUWRnECQ) — hosted off-repo since the file is over GitHub's 100 MB limit.
 
 ## Evaluation
 
