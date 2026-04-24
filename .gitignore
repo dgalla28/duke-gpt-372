@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+models/cache/
+*.log
+.streamlit/secrets.toml
+.backups/
+
+docs/video_scripts.md
+self_assessment_template.docx

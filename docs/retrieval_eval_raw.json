@@ -1,0 +1,1042 @@
+[
+  {
+    "tag": "paragraph_bge",
+    "use_reranker": false,
+    "mode": "hybrid",
+    "R@1": 0.3333333333333333,
+    "R@3": 0.5333333333333333,
+    "R@5": 0.6666666666666666,
+    "R@10": 0.6666666666666666,
+    "MRR": 0.4266666666666667,
+    "avg_latency_s": 0.03496328989664713,
+    "total_time_s": 0.5244991779327393,
+    "rows": [
+      {
+        "q": "What are the Trinity undergraduate graduation requirements?",
+        "hint": "trinity.duke.edu/undergraduate",
+        "rank": 1,
+        "latency": 0.08610320091247559
+      },
+      {
+        "q": "How do I contact the OIT help desk?",
+        "hint": "oit.duke.edu",
+        "rank": 1,
+        "latency": 0.023764848709106445
+      },
+      {
+        "q": "Where is the DukeReach office and what do they do?",
+        "hint": "studentaffairs.duke.edu/dukereach",
+        "rank": null,
+        "latency": 0.19173192977905273
+      },
+      {
+        "q": "What dining options are available on West Campus?",
+        "hint": "studentaffairs.duke.edu/dining",
+        "rank": null,
+        "latency": 0.02828073501586914
+      },
+      {
+        "q": "How do I register for classes as a new undergraduate?",
+        "hint": "registrar.duke.edu",
+        "rank": 3,
+        "latency": 0.028090953826904297
+      },
+      {
+        "q": "What are the hours of the main Duke library?",
+        "hint": "library.duke.edu",
+        "rank": null,
+        "latency": 0.0097808837890625
+      },
+      {
+        "q": "What student wellness resources are available at Duke?",
+        "hint": "studentaffairs.duke.edu/wellness",
+        "rank": 5,
+        "latency": 0.010702133178710938
+      },
+      {
+        "q": "How do I get a replacement Duke Card if I lose mine?",
+        "hint": "dukecard.duke.edu",
+        "rank": 3,
+        "latency": 0.01227712631225586
+      },
+      {
+        "q": "What career services does Duke offer for undergraduates?",
+        "hint": "careerhub.students.duke.edu",
+        "rank": null,
+        "latency": 0.013062000274658203
+      },
+      {
+        "q": "What financial aid programs does Duke offer?",
+        "hint": "financialaid.duke.edu",
+        "rank": 1,
+        "latency": 0.011712074279785156
+      },
+      {
+        "q": "What is the process for declaring a major in Trinity?",
+        "hint": "trinity.duke.edu",
+        "rank": 5,
+        "latency": 0.011656045913696289
+      },
+      {
+        "q": "What graduate programs does the Computer Science department offer?",
+        "hint": "cs.duke.edu/graduate",
+        "rank": 3,
+        "latency": 0.011281251907348633
+      },
+      {
+        "q": "I'm a first-year Trinity student \u2014 what do I need to do before the semester starts?",
+        "hint": "advising.duke.edu",
+        "rank": 1,
+        "latency": 0.05033707618713379
+      },
+      {
+        "q": "How do academic advising and course registration work together for new students?",
+        "hint": "advising.duke.edu",
+        "rank": 1,
+        "latency": 0.014177083969116211
+      },
+      {
+        "q": "If I'm interested in policy work, what resources and programs does Duke have?",
+        "hint": "sanford",
+        "rank": null,
+        "latency": 0.02149200439453125
+      }
+    ]
+  },
+  {
+    "tag": "paragraph_bge",
+    "use_reranker": true,
+    "mode": "hybrid",
+    "R@1": 0.26666666666666666,
+    "R@3": 0.6,
+    "R@5": 0.6,
+    "R@10": 0.6666666666666666,
+    "MRR": 0.42063492063492064,
+    "avg_latency_s": 0.10433181126912434,
+    "total_time_s": 1.565053939819336,
+    "rows": [
+      {
+        "q": "What are the Trinity undergraduate graduation requirements?",
+        "hint": "trinity.duke.edu/undergraduate",
+        "rank": 1,
+        "latency": 0.20597004890441895
+      },
+      {
+        "q": "How do I contact the OIT help desk?",
+        "hint": "oit.duke.edu",
+        "rank": 2,
+        "latency": 0.18510174751281738
+      },
+      {
+        "q": "Where is the DukeReach office and what do they do?",
+        "hint": "studentaffairs.duke.edu/dukereach",
+        "rank": null,
+        "latency": 0.12835407257080078
+      },
+      {
+        "q": "What dining options are available on West Campus?",
+        "hint": "studentaffairs.duke.edu/dining",
+        "rank": null,
+        "latency": 0.10181713104248047
+      },
+      {
+        "q": "How do I register for classes as a new undergraduate?",
+        "hint": "registrar.duke.edu",
+        "rank": 2,
+        "latency": 0.09366989135742188
+      },
+      {
+        "q": "What are the hours of the main Duke library?",
+        "hint": "library.duke.edu",
+        "rank": 7,
+        "latency": 0.09782886505126953
+      },
+      {
+        "q": "What student wellness resources are available at Duke?",
+        "hint": "studentaffairs.duke.edu/wellness",
+        "rank": null,
+        "latency": 0.08468198776245117
+      },
+      {
+        "q": "How do I get a replacement Duke Card if I lose mine?",
+        "hint": "dukecard.duke.edu",
+        "rank": 1,
+        "latency": 0.0979151725769043
+      },
+      {
+        "q": "What career services does Duke offer for undergraduates?",
+        "hint": "careerhub.students.duke.edu",
+        "rank": null,
+        "latency": 0.08105897903442383
+      },
+      {
+        "q": "What financial aid programs does Duke offer?",
+        "hint": "financialaid.duke.edu",
+        "rank": 1,
+        "latency": 0.07916975021362305
+      },
+      {
+        "q": "What is the process for declaring a major in Trinity?",
+        "hint": "trinity.duke.edu",
+        "rank": 3,
+        "latency": 0.09021401405334473
+      },
+      {
+        "q": "What graduate programs does the Computer Science department offer?",
+        "hint": "cs.duke.edu/graduate",
+        "rank": 1,
+        "latency": 0.0822451114654541
+      },
+      {
+        "q": "I'm a first-year Trinity student \u2014 what do I need to do before the semester starts?",
+        "hint": "advising.duke.edu",
+        "rank": 3,
+        "latency": 0.0758521556854248
+      },
+      {
+        "q": "How do academic advising and course registration work together for new students?",
+        "hint": "advising.duke.edu",
+        "rank": 2,
+        "latency": 0.07629203796386719
+      },
+      {
+        "q": "If I'm interested in policy work, what resources and programs does Duke have?",
+        "hint": "sanford",
+        "rank": null,
+        "latency": 0.08480620384216309
+      }
+    ]
+  },
+  {
+    "tag": "paragraph_openai",
+    "use_reranker": false,
+    "mode": "hybrid",
+    "R@1": 0.3333333333333333,
+    "R@3": 0.5333333333333333,
+    "R@5": 0.5333333333333333,
+    "R@10": 0.6666666666666666,
+    "MRR": 0.43174603174603177,
+    "avg_latency_s": 0.12865106264750162,
+    "total_time_s": 1.92991304397583,
+    "rows": [
+      {
+        "q": "What are the Trinity undergraduate graduation requirements?",
+        "hint": "trinity.duke.edu/undergraduate",
+        "rank": 1,
+        "latency": 0.46544504165649414
+      },
+      {
+        "q": "How do I contact the OIT help desk?",
+        "hint": "oit.duke.edu",
+        "rank": 1,
+        "latency": 0.09709882736206055
+      },
+      {
+        "q": "Where is the DukeReach office and what do they do?",
+        "hint": "studentaffairs.duke.edu/dukereach",
+        "rank": null,
+        "latency": 0.10657286643981934
+      },
+      {
+        "q": "What dining options are available on West Campus?",
+        "hint": "studentaffairs.duke.edu/dining",
+        "rank": null,
+        "latency": 0.09103608131408691
+      },
+      {
+        "q": "How do I register for classes as a new undergraduate?",
+        "hint": "registrar.duke.edu",
+        "rank": 3,
+        "latency": 0.10063529014587402
+      },
+      {
+        "q": "What are the hours of the main Duke library?",
+        "hint": "library.duke.edu",
+        "rank": 7,
+        "latency": 0.12125873565673828
+      },
+      {
+        "q": "What student wellness resources are available at Duke?",
+        "hint": "studentaffairs.duke.edu/wellness",
+        "rank": null,
+        "latency": 0.10580086708068848
+      },
+      {
+        "q": "How do I get a replacement Duke Card if I lose mine?",
+        "hint": "dukecard.duke.edu",
+        "rank": 1,
+        "latency": 0.09923696517944336
+      },
+      {
+        "q": "What career services does Duke offer for undergraduates?",
+        "hint": "careerhub.students.duke.edu",
+        "rank": null,
+        "latency": 0.10590910911560059
+      },
+      {
+        "q": "What financial aid programs does Duke offer?",
+        "hint": "financialaid.duke.edu",
+        "rank": 1,
+        "latency": 0.10341620445251465
+      },
+      {
+        "q": "What is the process for declaring a major in Trinity?",
+        "hint": "trinity.duke.edu",
+        "rank": 6,
+        "latency": 0.11519813537597656
+      },
+      {
+        "q": "What graduate programs does the Computer Science department offer?",
+        "hint": "cs.duke.edu/graduate",
+        "rank": 3,
+        "latency": 0.09796786308288574
+      },
+      {
+        "q": "I'm a first-year Trinity student \u2014 what do I need to do before the semester starts?",
+        "hint": "advising.duke.edu",
+        "rank": 2,
+        "latency": 0.10356402397155762
+      },
+      {
+        "q": "How do academic advising and course registration work together for new students?",
+        "hint": "advising.duke.edu",
+        "rank": 1,
+        "latency": 0.10411500930786133
+      },
+      {
+        "q": "If I'm interested in policy work, what resources and programs does Duke have?",
+        "hint": "sanford",
+        "rank": null,
+        "latency": 0.11251091957092285
+      }
+    ]
+  },
+  {
+    "tag": "paragraph_openai",
+    "use_reranker": true,
+    "mode": "hybrid",
+    "R@1": 0.3333333333333333,
+    "R@3": 0.6,
+    "R@5": 0.6,
+    "R@10": 0.6666666666666666,
+    "MRR": 0.45185185185185184,
+    "avg_latency_s": 0.2921288967132568,
+    "total_time_s": 4.382060766220093,
+    "rows": [
+      {
+        "q": "What are the Trinity undergraduate graduation requirements?",
+        "hint": "trinity.duke.edu/undergraduate",
+        "rank": 1,
+        "latency": 0.29480910301208496
+      },
+      {
+        "q": "How do I contact the OIT help desk?",
+        "hint": "oit.duke.edu",
+        "rank": 2,
+        "latency": 0.7113628387451172
+      },
+      {
+        "q": "Where is the DukeReach office and what do they do?",
+        "hint": "studentaffairs.duke.edu/dukereach",
+        "rank": null,
+        "latency": 0.23508286476135254
+      },
+      {
+        "q": "What dining options are available on West Campus?",
+        "hint": "studentaffairs.duke.edu/dining",
+        "rank": null,
+        "latency": 0.1855621337890625
+      },
+      {
+        "q": "How do I register for classes as a new undergraduate?",
+        "hint": "registrar.duke.edu",
+        "rank": 1,
+        "latency": 0.25381994247436523
+      },
+      {
+        "q": "What are the hours of the main Duke library?",
+        "hint": "library.duke.edu",
+        "rank": 9,
+        "latency": 0.23769187927246094
+      },
+      {
+        "q": "What student wellness resources are available at Duke?",
+        "hint": "studentaffairs.duke.edu/wellness",
+        "rank": null,
+        "latency": 0.18116402626037598
+      },
+      {
+        "q": "How do I get a replacement Duke Card if I lose mine?",
+        "hint": "dukecard.duke.edu",
+        "rank": 1,
+        "latency": 0.1976640224456787
+      },
+      {
+        "q": "What career services does Duke offer for undergraduates?",
+        "hint": "careerhub.students.duke.edu",
+        "rank": null,
+        "latency": 0.6198229789733887
+      },
+      {
+        "q": "What financial aid programs does Duke offer?",
+        "hint": "financialaid.duke.edu",
+        "rank": 1,
+        "latency": 0.323408842086792
+      },
+      {
+        "q": "What is the process for declaring a major in Trinity?",
+        "hint": "trinity.duke.edu",
+        "rank": 3,
+        "latency": 0.2513117790222168
+      },
+      {
+        "q": "What graduate programs does the Computer Science department offer?",
+        "hint": "cs.duke.edu/graduate",
+        "rank": 1,
+        "latency": 0.27556610107421875
+      },
+      {
+        "q": "I'm a first-year Trinity student \u2014 what do I need to do before the semester starts?",
+        "hint": "advising.duke.edu",
+        "rank": 3,
+        "latency": 0.1782548427581787
+      },
+      {
+        "q": "How do academic advising and course registration work together for new students?",
+        "hint": "advising.duke.edu",
+        "rank": 2,
+        "latency": 0.20459604263305664
+      },
+      {
+        "q": "If I'm interested in policy work, what resources and programs does Duke have?",
+        "hint": "sanford",
+        "rank": null,
+        "latency": 0.23181605339050293
+      }
+    ]
+  },
+  {
+    "tag": "fixed_bge",
+    "use_reranker": false,
+    "mode": "hybrid",
+    "R@1": 0.13333333333333333,
+    "R@3": 0.5333333333333333,
+    "R@5": 0.5333333333333333,
+    "R@10": 0.6,
+    "MRR": 0.3,
+    "avg_latency_s": 0.011770534515380859,
+    "total_time_s": 0.1765897274017334,
+    "rows": [
+      {
+        "q": "What are the Trinity undergraduate graduation requirements?",
+        "hint": "trinity.duke.edu/undergraduate",
+        "rank": 1,
+        "latency": 0.01357889175415039
+      },
+      {
+        "q": "How do I contact the OIT help desk?",
+        "hint": "oit.duke.edu",
+        "rank": 2,
+        "latency": 0.012439966201782227
+      },
+      {
+        "q": "Where is the DukeReach office and what do they do?",
+        "hint": "studentaffairs.duke.edu/dukereach",
+        "rank": null,
+        "latency": 0.014219045639038086
+      },
+      {
+        "q": "What dining options are available on West Campus?",
+        "hint": "studentaffairs.duke.edu/dining",
+        "rank": null,
+        "latency": 0.010781049728393555
+      },
+      {
+        "q": "How do I register for classes as a new undergraduate?",
+        "hint": "registrar.duke.edu",
+        "rank": 3,
+        "latency": 0.012777328491210938
+      },
+      {
+        "q": "What are the hours of the main Duke library?",
+        "hint": "library.duke.edu",
+        "rank": null,
+        "latency": 0.01072072982788086
+      },
+      {
+        "q": "What student wellness resources are available at Duke?",
+        "hint": "studentaffairs.duke.edu/wellness",
+        "rank": null,
+        "latency": 0.009984016418457031
+      },
+      {
+        "q": "How do I get a replacement Duke Card if I lose mine?",
+        "hint": "dukecard.duke.edu",
+        "rank": 6,
+        "latency": 0.012937068939208984
+      },
+      {
+        "q": "What career services does Duke offer for undergraduates?",
+        "hint": "careerhub.students.duke.edu",
+        "rank": null,
+        "latency": 0.010948657989501953
+      },
+      {
+        "q": "What financial aid programs does Duke offer?",
+        "hint": "financialaid.duke.edu",
+        "rank": 2,
+        "latency": 0.010531187057495117
+      },
+      {
+        "q": "What is the process for declaring a major in Trinity?",
+        "hint": "trinity.duke.edu",
+        "rank": 3,
+        "latency": 0.012034893035888672
+      },
+      {
+        "q": "What graduate programs does the Computer Science department offer?",
+        "hint": "cs.duke.edu/graduate",
+        "rank": 3,
+        "latency": 0.01123809814453125
+      },
+      {
+        "q": "I'm a first-year Trinity student \u2014 what do I need to do before the semester starts?",
+        "hint": "advising.duke.edu",
+        "rank": 3,
+        "latency": 0.012029409408569336
+      },
+      {
+        "q": "How do academic advising and course registration work together for new students?",
+        "hint": "advising.duke.edu",
+        "rank": 1,
+        "latency": 0.012981891632080078
+      },
+      {
+        "q": "If I'm interested in policy work, what resources and programs does Duke have?",
+        "hint": "sanford",
+        "rank": null,
+        "latency": 0.009355783462524414
+      }
+    ]
+  },
+  {
+    "tag": "fixed_bge",
+    "use_reranker": true,
+    "mode": "hybrid",
+    "R@1": 0.26666666666666666,
+    "R@3": 0.5333333333333333,
+    "R@5": 0.6,
+    "R@10": 0.6666666666666666,
+    "MRR": 0.42619047619047623,
+    "avg_latency_s": 0.0865675926208496,
+    "total_time_s": 1.2985658645629883,
+    "rows": [
+      {
+        "q": "What are the Trinity undergraduate graduation requirements?",
+        "hint": "trinity.duke.edu/undergraduate",
+        "rank": 1,
+        "latency": 0.10363197326660156
+      },
+      {
+        "q": "How do I contact the OIT help desk?",
+        "hint": "oit.duke.edu",
+        "rank": 2,
+        "latency": 0.11020398139953613
+      },
+      {
+        "q": "Where is the DukeReach office and what do they do?",
+        "hint": "studentaffairs.duke.edu/dukereach",
+        "rank": null,
+        "latency": 0.13246488571166992
+      },
+      {
+        "q": "What dining options are available on West Campus?",
+        "hint": "studentaffairs.duke.edu/dining",
+        "rank": null,
+        "latency": 0.06755590438842773
+      },
+      {
+        "q": "How do I register for classes as a new undergraduate?",
+        "hint": "registrar.duke.edu",
+        "rank": 2,
+        "latency": 0.06937026977539062
+      },
+      {
+        "q": "What are the hours of the main Duke library?",
+        "hint": "library.duke.edu",
+        "rank": 7,
+        "latency": 0.14047503471374512
+      },
+      {
+        "q": "What student wellness resources are available at Duke?",
+        "hint": "studentaffairs.duke.edu/wellness",
+        "rank": null,
+        "latency": 0.06480622291564941
+      },
+      {
+        "q": "How do I get a replacement Duke Card if I lose mine?",
+        "hint": "dukecard.duke.edu",
+        "rank": 1,
+        "latency": 0.08595776557922363
+      },
+      {
+        "q": "What career services does Duke offer for undergraduates?",
+        "hint": "careerhub.students.duke.edu",
+        "rank": null,
+        "latency": 0.07522797584533691
+      },
+      {
+        "q": "What financial aid programs does Duke offer?",
+        "hint": "financialaid.duke.edu",
+        "rank": 1,
+        "latency": 0.06670594215393066
+      },
+      {
+        "q": "What is the process for declaring a major in Trinity?",
+        "hint": "trinity.duke.edu",
+        "rank": 4,
+        "latency": 0.07435011863708496
+      },
+      {
+        "q": "What graduate programs does the Computer Science department offer?",
+        "hint": "cs.duke.edu/graduate",
+        "rank": 1,
+        "latency": 0.06630802154541016
+      },
+      {
+        "q": "I'm a first-year Trinity student \u2014 what do I need to do before the semester starts?",
+        "hint": "advising.duke.edu",
+        "rank": 2,
+        "latency": 0.09225082397460938
+      },
+      {
+        "q": "How do academic advising and course registration work together for new students?",
+        "hint": "advising.duke.edu",
+        "rank": 2,
+        "latency": 0.07854890823364258
+      },
+      {
+        "q": "If I'm interested in policy work, what resources and programs does Duke have?",
+        "hint": "sanford",
+        "rank": null,
+        "latency": 0.07065606117248535
+      }
+    ]
+  },
+  {
+    "tag": "fixed_openai",
+    "use_reranker": false,
+    "mode": "hybrid",
+    "R@1": 0.26666666666666666,
+    "R@3": 0.5333333333333333,
+    "R@5": 0.6666666666666666,
+    "R@10": 0.6666666666666666,
+    "MRR": 0.41888888888888887,
+    "avg_latency_s": 0.12694307963053386,
+    "total_time_s": 1.9042468070983887,
+    "rows": [
+      {
+        "q": "What are the Trinity undergraduate graduation requirements?",
+        "hint": "trinity.duke.edu/undergraduate",
+        "rank": 1,
+        "latency": 0.4370279312133789
+      },
+      {
+        "q": "How do I contact the OIT help desk?",
+        "hint": "oit.duke.edu",
+        "rank": 1,
+        "latency": 0.10422778129577637
+      },
+      {
+        "q": "Where is the DukeReach office and what do they do?",
+        "hint": "studentaffairs.duke.edu/dukereach",
+        "rank": null,
+        "latency": 0.09555411338806152
+      },
+      {
+        "q": "What dining options are available on West Campus?",
+        "hint": "studentaffairs.duke.edu/dining",
+        "rank": null,
+        "latency": 0.09878802299499512
+      },
+      {
+        "q": "How do I register for classes as a new undergraduate?",
+        "hint": "registrar.duke.edu",
+        "rank": 2,
+        "latency": 0.09879088401794434
+      },
+      {
+        "q": "What are the hours of the main Duke library?",
+        "hint": "library.duke.edu",
+        "rank": 5,
+        "latency": 0.13050103187561035
+      },
+      {
+        "q": "What student wellness resources are available at Duke?",
+        "hint": "studentaffairs.duke.edu/wellness",
+        "rank": null,
+        "latency": 0.09046220779418945
+      },
+      {
+        "q": "How do I get a replacement Duke Card if I lose mine?",
+        "hint": "dukecard.duke.edu",
+        "rank": 2,
+        "latency": 0.09654092788696289
+      },
+      {
+        "q": "What career services does Duke offer for undergraduates?",
+        "hint": "careerhub.students.duke.edu",
+        "rank": null,
+        "latency": 0.0940549373626709
+      },
+      {
+        "q": "What financial aid programs does Duke offer?",
+        "hint": "financialaid.duke.edu",
+        "rank": 4,
+        "latency": 0.09986686706542969
+      },
+      {
+        "q": "What is the process for declaring a major in Trinity?",
+        "hint": "trinity.duke.edu",
+        "rank": 1,
+        "latency": 0.14220595359802246
+      },
+      {
+        "q": "What graduate programs does the Computer Science department offer?",
+        "hint": "cs.duke.edu/graduate",
+        "rank": 3,
+        "latency": 0.09269213676452637
+      },
+      {
+        "q": "I'm a first-year Trinity student \u2014 what do I need to do before the semester starts?",
+        "hint": "advising.duke.edu",
+        "rank": 2,
+        "latency": 0.10405611991882324
+      },
+      {
+        "q": "How do academic advising and course registration work together for new students?",
+        "hint": "advising.duke.edu",
+        "rank": 1,
+        "latency": 0.11081433296203613
+      },
+      {
+        "q": "If I'm interested in policy work, what resources and programs does Duke have?",
+        "hint": "sanford",
+        "rank": null,
+        "latency": 0.10856294631958008
+      }
+    ]
+  },
+  {
+    "tag": "fixed_openai",
+    "use_reranker": true,
+    "mode": "hybrid",
+    "R@1": 0.3333333333333333,
+    "R@3": 0.5333333333333333,
+    "R@5": 0.6,
+    "R@10": 0.7333333333333333,
+    "MRR": 0.4666666666666667,
+    "avg_latency_s": 0.3245903968811035,
+    "total_time_s": 4.868978977203369,
+    "rows": [
+      {
+        "q": "What are the Trinity undergraduate graduation requirements?",
+        "hint": "trinity.duke.edu/undergraduate",
+        "rank": 1,
+        "latency": 0.3651468753814697
+      },
+      {
+        "q": "How do I contact the OIT help desk?",
+        "hint": "oit.duke.edu",
+        "rank": 2,
+        "latency": 0.2021939754486084
+      },
+      {
+        "q": "Where is the DukeReach office and what do they do?",
+        "hint": "studentaffairs.duke.edu/dukereach",
+        "rank": 8,
+        "latency": 0.23631882667541504
+      },
+      {
+        "q": "What dining options are available on West Campus?",
+        "hint": "studentaffairs.duke.edu/dining",
+        "rank": null,
+        "latency": 0.24036097526550293
+      },
+      {
+        "q": "How do I register for classes as a new undergraduate?",
+        "hint": "registrar.duke.edu",
+        "rank": 1,
+        "latency": 0.2570919990539551
+      },
+      {
+        "q": "What are the hours of the main Duke library?",
+        "hint": "library.duke.edu",
+        "rank": 8,
+        "latency": 0.27425694465637207
+      },
+      {
+        "q": "What student wellness resources are available at Duke?",
+        "hint": "studentaffairs.duke.edu/wellness",
+        "rank": null,
+        "latency": 0.3162710666656494
+      },
+      {
+        "q": "How do I get a replacement Duke Card if I lose mine?",
+        "hint": "dukecard.duke.edu",
+        "rank": 1,
+        "latency": 1.5530927181243896
+      },
+      {
+        "q": "What career services does Duke offer for undergraduates?",
+        "hint": "careerhub.students.duke.edu",
+        "rank": null,
+        "latency": 0.1786198616027832
+      },
+      {
+        "q": "What financial aid programs does Duke offer?",
+        "hint": "financialaid.duke.edu",
+        "rank": 1,
+        "latency": 0.190201997756958
+      },
+      {
+        "q": "What is the process for declaring a major in Trinity?",
+        "hint": "trinity.duke.edu",
+        "rank": 4,
+        "latency": 0.1940779685974121
+      },
+      {
+        "q": "What graduate programs does the Computer Science department offer?",
+        "hint": "cs.duke.edu/graduate",
+        "rank": 1,
+        "latency": 0.2044506072998047
+      },
+      {
+        "q": "I'm a first-year Trinity student \u2014 what do I need to do before the semester starts?",
+        "hint": "advising.duke.edu",
+        "rank": 2,
+        "latency": 0.23511600494384766
+      },
+      {
+        "q": "How do academic advising and course registration work together for new students?",
+        "hint": "advising.duke.edu",
+        "rank": 2,
+        "latency": 0.19631624221801758
+      },
+      {
+        "q": "If I'm interested in policy work, what resources and programs does Duke have?",
+        "hint": "sanford",
+        "rank": null,
+        "latency": 0.2253398895263672
+      }
+    ]
+  },
+  {
+    "tag": "paragraph_bge",
+    "use_reranker": true,
+    "mode": "dense",
+    "R@1": 0.3333333333333333,
+    "R@3": 0.6,
+    "R@5": 0.6,
+    "R@10": 0.7333333333333333,
+    "MRR": 0.4585185185185185,
+    "avg_latency_s": 0.08855110804239909,
+    "total_time_s": 1.3283309936523438,
+    "rows": [
+      {
+        "q": "What are the Trinity undergraduate graduation requirements?",
+        "hint": "trinity.duke.edu/undergraduate",
+        "rank": 1,
+        "latency": 0.07513761520385742
+      },
+      {
+        "q": "How do I contact the OIT help desk?",
+        "hint": "oit.duke.edu",
+        "rank": 2,
+        "latency": 0.10403704643249512
+      },
+      {
+        "q": "Where is the DukeReach office and what do they do?",
+        "hint": "studentaffairs.duke.edu/dukereach",
+        "rank": null,
+        "latency": 0.28161096572875977
+      },
+      {
+        "q": "What dining options are available on West Campus?",
+        "hint": "studentaffairs.duke.edu/dining",
+        "rank": 10,
+        "latency": 0.09949803352355957
+      },
+      {
+        "q": "How do I register for classes as a new undergraduate?",
+        "hint": "registrar.duke.edu",
+        "rank": 1,
+        "latency": 0.06963729858398438
+      },
+      {
+        "q": "What are the hours of the main Duke library?",
+        "hint": "library.duke.edu",
+        "rank": 9,
+        "latency": 0.07281994819641113
+      },
+      {
+        "q": "What student wellness resources are available at Duke?",
+        "hint": "studentaffairs.duke.edu/wellness",
+        "rank": null,
+        "latency": 0.07235574722290039
+      },
+      {
+        "q": "How do I get a replacement Duke Card if I lose mine?",
+        "hint": "dukecard.duke.edu",
+        "rank": 1,
+        "latency": 0.08629608154296875
+      },
+      {
+        "q": "What career services does Duke offer for undergraduates?",
+        "hint": "careerhub.students.duke.edu",
+        "rank": null,
+        "latency": 0.0671241283416748
+      },
+      {
+        "q": "What financial aid programs does Duke offer?",
+        "hint": "financialaid.duke.edu",
+        "rank": 1,
+        "latency": 0.060775041580200195
+      },
+      {
+        "q": "What is the process for declaring a major in Trinity?",
+        "hint": "trinity.duke.edu",
+        "rank": 3,
+        "latency": 0.0754549503326416
+      },
+      {
+        "q": "What graduate programs does the Computer Science department offer?",
+        "hint": "cs.duke.edu/graduate",
+        "rank": 1,
+        "latency": 0.06516790390014648
+      },
+      {
+        "q": "I'm a first-year Trinity student \u2014 what do I need to do before the semester starts?",
+        "hint": "advising.duke.edu",
+        "rank": 3,
+        "latency": 0.06549191474914551
+      },
+      {
+        "q": "How do academic advising and course registration work together for new students?",
+        "hint": "advising.duke.edu",
+        "rank": 2,
+        "latency": 0.07095193862915039
+      },
+      {
+        "q": "If I'm interested in policy work, what resources and programs does Duke have?",
+        "hint": "sanford",
+        "rank": null,
+        "latency": 0.06190800666809082
+      }
+    ]
+  },
+  {
+    "tag": "paragraph_bge",
+    "use_reranker": true,
+    "mode": "bm25",
+    "R@1": 0.2,
+    "R@3": 0.4666666666666667,
+    "R@5": 0.4666666666666667,
+    "R@10": 0.4666666666666667,
+    "MRR": 0.3333333333333333,
+    "avg_latency_s": 0.0697134017944336,
+    "total_time_s": 1.0457630157470703,
+    "rows": [
+      {
+        "q": "What are the Trinity undergraduate graduation requirements?",
+        "hint": "trinity.duke.edu/undergraduate",
+        "rank": 1,
+        "latency": 0.07323312759399414
+      },
+      {
+        "q": "How do I contact the OIT help desk?",
+        "hint": "oit.duke.edu",
+        "rank": 2,
+        "latency": 0.09117603302001953
+      },
+      {
+        "q": "Where is the DukeReach office and what do they do?",
+        "hint": "studentaffairs.duke.edu/dukereach",
+        "rank": null,
+        "latency": 0.06535196304321289
+      },
+      {
+        "q": "What dining options are available on West Campus?",
+        "hint": "studentaffairs.duke.edu/dining",
+        "rank": null,
+        "latency": 0.06517887115478516
+      },
+      {
+        "q": "How do I register for classes as a new undergraduate?",
+        "hint": "registrar.duke.edu",
+        "rank": 2,
+        "latency": 0.09342002868652344
+      },
+      {
+        "q": "What are the hours of the main Duke library?",
+        "hint": "library.duke.edu",
+        "rank": null,
+        "latency": 0.06321501731872559
+      },
+      {
+        "q": "What student wellness resources are available at Duke?",
+        "hint": "studentaffairs.duke.edu/wellness",
+        "rank": null,
+        "latency": 0.060315847396850586
+      },
+      {
+        "q": "How do I get a replacement Duke Card if I lose mine?",
+        "hint": "dukecard.duke.edu",
+        "rank": null,
+        "latency": 0.07627606391906738
+      },
+      {
+        "q": "What career services does Duke offer for undergraduates?",
+        "hint": "careerhub.students.duke.edu",
+        "rank": null,
+        "latency": 0.05865025520324707
+      },
+      {
+        "q": "What financial aid programs does Duke offer?",
+        "hint": "financialaid.duke.edu",
+        "rank": 1,
+        "latency": 0.06658411026000977
+      },
+      {
+        "q": "What is the process for declaring a major in Trinity?",
+        "hint": "trinity.duke.edu",
+        "rank": null,
+        "latency": 0.05815720558166504
+      },
+      {
+        "q": "What graduate programs does the Computer Science department offer?",
+        "hint": "cs.duke.edu/graduate",
+        "rank": 1,
+        "latency": 0.05637717247009277
+      },
+      {
+        "q": "I'm a first-year Trinity student \u2014 what do I need to do before the semester starts?",
+        "hint": "advising.duke.edu",
+        "rank": 2,
+        "latency": 0.06615328788757324
+      },
+      {
+        "q": "How do academic advising and course registration work together for new students?",
+        "hint": "advising.duke.edu",
+        "rank": 2,
+        "latency": 0.0725400447845459
+      },
+      {
+        "q": "If I'm interested in policy work, what resources and programs does Duke have?",
+        "hint": "sanford",
+        "rank": null,
+        "latency": 0.0790719985961914
+      }
+    ]
+  }
+]
